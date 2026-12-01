@@ -1,0 +1,107 @@
+:root {
+  --gold: hsl(31, 77%, 52%);
+  --cyan: hsl(184, 100%, 22%);
+  --green: hsl(179, 100%, 13%);
+  --text-white: hsla(0, 0%, 100%, 0.75);
+  --bg-gray: hsl(0, 0%, 95%);
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--bg-gray);
+  font-family: 'Lexend Deca', sans-serif;
+  font-size: 15px;
+  min-height: 100vh;
+  display: grid;
+  align-content: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.cards-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr 1fr;
+  max-width: 900px;
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.card {
+  padding: 40px;
+}
+
+.card-sedans {
+  background-color: var(--gold);
+}
+
+.card-suvs {
+  background-color: var(--cyan);
+}
+
+.card-luxury {
+  background-color: var(--green);
+}
+
+.card-icon {
+  display: block;
+  margin-bottom: 30px;
+}
+
+.card-title {
+  font-family: 'Big Shoulders Display', sans-serif;
+  font-weight: 700;
+  font-size: 38px;
+  text-transform: uppercase;
+  color: var(--bg-gray);
+  margin-bottom: 20px;
+  line-height: 1;
+}
+
+.card-text {
+  color: var(--text-white);
+  line-height: 1.6;
+  margin-bottom: 70px;
+}
+
+.btn {
+  display: inline-block;
+  text-decoration: none;
+  background-color: var(--bg-gray);
+  padding: 12px 28px;
+  border-radius: 25px;
+  border: 2px solid var(--bg-gray);
+  transition: 0.3s;
+}
+
+.card-sedans .btn {
+  color: var(--gold);
+}
+
+.card-suvs .btn {
+  color: var(--cyan);
+}
+
+.card-luxury .btn {
+  color: var(--green);
+}
+
+.btn:hover {
+  background-color: transparent;
+  color: var(--bg-gray);
+}
+
+@media (max-width: 768px) {
+  .cards-grid {
+    grid-template-columns: 1fr;
+    max-width: 340px;
+  }
+
+  .card-text {
+    margin-bottom: 30px;
+  }
+}
